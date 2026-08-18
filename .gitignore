@@ -1,38 +1,65 @@
+# Java / Maven build outputs
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+build/
+out/
+bin/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
 
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
+# IDE and editor metadata
+.idea/
+.vscode/
+.fleet/
+.settings/
 *.iml
 *.ipr
-
-### Eclipse ###
-.apt_generated
+*.iws
+*.code-workspace
 .classpath
-.factorypath
 .project
-.settings
-.springBeans
-.sts4-cache
+.factorypath
+nbproject/private/
+.nb-gradle/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+application-local.properties
+application-*.local.properties
+*.local.properties
 
-### VS Code ###
-.vscode/
+# Runtime data and local databases
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.mv.db
+*.trace.db
+*.log
+logs/
+*.pid
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+.cache/
+tmp/
+temp/
+hs_err_pid*
+replay_pid*
+*.jfr
 
-### Mac OS ###
+# Operating system files
 .DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
